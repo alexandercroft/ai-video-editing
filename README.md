@@ -14,6 +14,16 @@ This is the written companion to the video ["ChatGPT and Claude edit my Reels an
 4. Paste the [editing prompt](prompts/edit.en.md). The agent shows a cut plan and waits for your "yes".
 5. Watch the video and send your changes as a list with timecodes.
 
+## Guides in this repository
+
+| Guide | What is inside |
+|---|---|
+| [Motion graphics: from brief to storyboard](guides/motion.en.md) | brief, style, storyboard, a critic prompt |
+| [Caption rules](guides/captions.en.md) | how to split, how long to keep, where to put |
+| [Video review checklist](guides/review.en.md) | what to check before publishing |
+| [Template for changes](guides/changes.en.md) | how to ask so that the agent gets it right |
+| [YouTube chapters](guides/chapters.en.md) | timecodes from a transcript, with a checking script |
+
 ## What to install
 
 | Tool | What it does | Required |
@@ -133,10 +143,11 @@ Much of the rough work, yes. Taste, rhythm and deciding what to keep stay with a
 
 ## Next
 
-- Part two of the series, on motion graphics (in Russian): [youtu.be/qjVkFxXf6O0](https://youtu.be/qjVkFxXf6O0)
+- [Motion graphics: from brief to storyboard](guides/motion.en.md), the written companion to [part two of the series](https://youtu.be/qjVkFxXf6O0) (in Russian)
 
 ## More tools by the author
 
+- [Telegram media bot](https://github.com/alexandercroft/telegram-media-bot) — your own bot: a link in, a file or a transcript out
 - [The TET](https://github.com/alexandercroft/the-tet) — downloads media from YouTube, Instagram, TikTok, Threads and Telegram
 - [SCRIBE](https://github.com/alexandercroft/scribe) — turns audio and video into text locally on a Mac
 - [FFMPEG Converter](https://github.com/alexandercroft/ffmpeg-converter) — converts media to MOV, MP3 or WAV

@@ -21,6 +21,13 @@ Instructions for an AI coding agent (Claude Code, Codex and others). Reply in th
 8. **Loudness.** Aim for −14 LUFS and at most −1 dBTP. Measure the result with `ebur128`.
 9. **Check the finished file.** Compare the duration with the plan, look at a contact sheet and at frames around every join, transcribe again and compare with the approved phrases. If a phrase is missing, transcribe that segment separately before calling it an error.
 
+## Other tasks
+
+- Motion graphics from scratch: [guides/motion.en.md](guides/motion.en.md). Do not render before the storyboard is approved.
+- Captions: [guides/captions.en.md](guides/captions.en.md).
+- Final check: [guides/review.en.md](guides/review.en.md).
+- YouTube chapters: [guides/chapters.en.md](guides/chapters.en.md) and `scripts/chapters.py`.
+
 ## Changes
 
 Change only what the user named. Save a new version instead of overwriting the previous one.

@@ -14,6 +14,16 @@
 4. Вставь [промпт монтажа](prompts/edit.ru.md). Нейросеть покажет план реза и подождёт твоего «да».
 5. Посмотри ролик и дай правки списком, с таймкодами.
 
+## Гайды в этом репозитории
+
+| Гайд | Что внутри |
+|---|---|
+| [Моушн-ролик: от брифа до раскадровки](guides/motion.ru.md) | бриф, стиль, раскадровка, промпт критика |
+| [Правила субтитров](guides/captions.ru.md) | как делить, сколько держать, где ставить |
+| [Чек-лист проверки ролика](guides/review.ru.md) | что проверить до публикации |
+| [Шаблон правок](guides/changes.ru.md) | как просить, чтобы нейросеть поняла с первого раза |
+| [Главы для YouTube](guides/chapters.ru.md) | таймкоды из расшифровки и скрипт проверки |
+
 ## Что нужно установить
 
 | Инструмент | Зачем | Обязателен |
@@ -133,11 +143,12 @@ FFmpeg и Whisper работают на компьютере. Но текст р
 
 ## Дальше
 
-- Второй ролик серии, про моушн-графику: [youtu.be/qjVkFxXf6O0](https://youtu.be/qjVkFxXf6O0)
+- [Моушн-ролик: от брифа до раскадровки](guides/motion.ru.md) — текст ко [второму ролику серии](https://youtu.be/qjVkFxXf6O0)
 - Мой готовый скилл для монтажа и графики в этот репозиторий не входит. Его и расширенный промпт можно [попросить в Telegram](https://t.me/m/ysPNcu4rNDky).
 
 ## Другие инструменты автора
 
+- [Свой Telegram-бот](https://github.com/alexandercroft/telegram-media-bot/blob/main/README.ru.md) — присылаешь ссылку, получаешь файл или текст
 - [The TET](https://github.com/alexandercroft/the-tet/blob/main/README.ru.md) — скачивает медиа из YouTube, Instagram, TikTok, Threads и Telegram
 - [SCRIBE](https://github.com/alexandercroft/scribe/blob/main/README.ru.md) — переводит аудио и видео в текст прямо на Mac
 - [FFMPEG Converter](https://github.com/alexandercroft/ffmpeg-converter/blob/main/README.ru.md) — конвертирует медиа в MOV, MP3 или WAV
